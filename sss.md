@@ -1,4 +1,4 @@
-# Online C++ ile Nesne Yönelimli Programlama Dili Kursu - 16 Kasım 2026 – Sık Sorulan Sorular
+# Online C++ ile Nesne Yönelimli Programlama Dili Kursu - 18 Ocak 2027 – Sık Sorulan Sorular
 
 Aşağıda __Kaan Aslan__ tarafından verilen __Online C++ Programlama Dili Kursu__ ile ilgili katılımcıların çok sık sorduğu sorular yer alıyor. Bu sayfa okuyuculardan yeni sorular geldikçe güncellenmektedir.
 
