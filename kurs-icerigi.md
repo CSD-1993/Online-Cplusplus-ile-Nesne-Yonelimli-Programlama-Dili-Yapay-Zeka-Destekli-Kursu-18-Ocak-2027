@@ -1,4 +1,4 @@
-# Online C++ ile Nesne Yönelimli Programlama (180 Saat)
+# Online C++ ile Nesne Yönelimli Programlama Dili - Yapay Zeka Destekli (180 Saat)
 
 ## C++ Dilinin Genel Tanıtımı
 + C++ dilinin tarihçesi
