@@ -1,4 +1,4 @@
-# Online C++ ile Nesne Yönelimli Programlama Dili Kursu - 18 Ocak 2027
+# Online C++ ile Nesne Yönelimli Programlama Dili -Yapay Zeka Destekli Kursu - 18 Ocak 2027
 
 + Kurs [`C ve Sistem Programcıları Derneği`](http://www.csystem.org/) tarafından __"Sistem Bilgisayar"__ iş birliği ile düzenlenmektedir.
 + Kurs __18 Ocak 2027__ tarihinde başlayacaktır.
