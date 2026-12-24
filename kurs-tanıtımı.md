@@ -1,4 +1,4 @@
-# Online C++ ile Nesne Yönelimli Programlama Dili - Yapay Zeka Destekli Kursu - Genel Tanıtım
+# Online C++ ile Nesne Yönelimli Programlama Dili Kursu (Yapay Zeka Destekli) - Genel Tanıtım
 
 + Bu kurs [C ve Sistem Programcıları Derneği](www.csystem.org) ve Sistem Bilgisayar Hizmetleri tarafından düzenlenmektedir. 
 
